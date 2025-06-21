@@ -19,8 +19,16 @@ const withAuth = (WrappedComponent: React.ComponentType<any>) => {
       });
     }, [router, isAuthChecked]);
 
+    const CheckAuthenticated = async () => {
+      if ((await getAccessToken()) === 'bearer123123') {
+        auth?.setAuthenticate({ authed: true })
+        setAuthChecked(true);
+        return true;
+      } else {
+        return false;
+      }
+    };
 
-    
     return <WrappedComponent {...props} />;
   };
   return WrapperCommponent;
