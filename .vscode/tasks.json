@@ -4,7 +4,7 @@
     {
       "label": "run-nextjs-start",
       "type": "shell",
-      "command": "npm start --silent --no-progress",
+      "command": "npm install --silent --no-progress",
       "options": {
         "cwd": "${workspaceFolder}"
       },
