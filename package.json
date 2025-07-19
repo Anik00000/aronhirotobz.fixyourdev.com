@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "npm install && npm run dev",
     "lint": "next lint"
   },
   "dependencies": {
@@ -25,10 +25,7 @@
     "bootstrap": "^5.3.2",
     "chart.js": "^4.4.0",
     "dayjs": "^1.11.10",
-    "eslint": "8.49.0",
-    "eslint-config-next": "13.5.2",
     "execp": "^0.0.1",
-    "fs": "^0.0.1-security",
     "next": "13.5.2",
     "node-fetch": "^2.6.7",
     "postcss": "8.4.30",
